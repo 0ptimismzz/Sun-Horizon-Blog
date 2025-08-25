@@ -71,7 +71,7 @@ public class CommentController extends BaseController implements CommentControll
     }
 
     @Override
-    public GraceJSONResult commentCounts(String articleId, Integer page, Integer pageSize) {
+    public GraceJSONResult commentQuery(String articleId, Integer page, Integer pageSize) {
         if (page == null) {
             page = COMMON_START_PAGE;
         }

@@ -27,7 +27,7 @@ public interface CommentControllerApi {
 
     @Operation(summary = "查询文章所有的评论列表", description = "查询文章所有的评论列表", method = "GET")
     @GetMapping("/list")
-    public GraceJSONResult commentCounts(@RequestParam String articleId,
+    public GraceJSONResult commentQuery(@RequestParam String articleId,
                                          @RequestParam Integer page,
                                          @RequestParam Integer pageSize);
 
